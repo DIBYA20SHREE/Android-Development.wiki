@@ -1,2 +1,5 @@
 Welcome to the Android-Development wiki!
-[Read from this](https://github.com/Zhuinden/guide-to-kotlin/wiki/1.)-Major-Syntax-Differences#inverted-argument-order-no-semi-colons-void-vs-unit-object-vs-any-fun)
+
+
+
+[Read this](https://github.com/Zhuinden/guide-to-kotlin/wiki)
